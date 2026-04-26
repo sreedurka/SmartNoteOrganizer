@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "530446593727",
+    "project_id": "smartnotesapp-80c6c",
+    "storage_bucket": "smartnotesapp-80c6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530446593727:android:a37feced2d98ccb974600a",
+        "android_client_info": {
+          "package_name": "easy.tuto.notespro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "530446593727-c31lru6emsf4jbglig5712mkts8ppdbe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgscQUmknKz2sA6EWePsY_g58wxrKQRcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "530446593727-c31lru6emsf4jbglig5712mkts8ppdbe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
